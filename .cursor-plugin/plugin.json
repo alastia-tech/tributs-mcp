@@ -1,7 +1,7 @@
 {
   "name": "tributs",
   "description": "Read your Andorran books, bank and tax filings from Tributs. Read-only.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": { "name": "Alastia", "email": "hola@tributs.ad" },
   "homepage": "https://tributs.ad/en/ai",
   "repository": "https://github.com/alastia-tech/tributs-mcp",
